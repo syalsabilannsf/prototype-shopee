@@ -1,0 +1,199 @@
+/* Header Notifikasi */
+.top-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 60px;
+    background-color: var(--bg-light);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    border-bottom: 1px solid var(--border-color);
+    z-index: 100;
+}
+
+.back-btn {
+    color: var(--shopee-orange);
+    font-size: 24px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+.header-title {
+    font-size: 17px;
+    font-weight: 600;
+    color: #222;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.read-all-btn {
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    font-size: 13px;
+    font-weight: 500;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.read-all-btn:active {
+    color: var(--shopee-orange);
+}
+
+/* Bubble / Tab Filter Horizontal */
+.filter-tabs-container {
+    position: fixed;
+    top: 60px;
+    left: 0;
+    right: 0;
+    background-color: var(--bg-light);
+    border-bottom: 1px solid var(--border-color);
+    z-index: 99;
+}
+
+.filter-tabs {
+    display: flex;
+    gap: 8px;
+    padding: 12px 16px;
+    overflow-x: auto;
+    /* Menyembunyikan scrollbar tapi tetap bisa digeser */
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.filter-tabs::-webkit-scrollbar {
+    display: none;
+}
+
+.filter-bubble {
+    background-color: #f0f0f0;
+    color: #555;
+    border: none;
+    border-radius: 20px;
+    padding: 6px 14px;
+    font-size: 12px;
+    font-weight: 600;
+    font-family: inherit;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.filter-bubble.active {
+    background-color: var(--shopee-orange);
+    color: white;
+}
+
+/* Area Daftar Notifikasi */
+.notification-main {
+    margin-top: 115px;
+    /* Kompensasi untuk header + tabs */
+    padding-bottom: 20px;
+}
+
+.notif-item {
+    display: flex;
+    gap: 12px;
+    padding: 16px;
+    background-color: var(--bg-light);
+    border-bottom: 1px solid var(--border-color);
+    cursor: pointer;
+}
+
+.notif-item.unread {
+    background-color: #fffaf9;
+    /* Latar belakang samar untuk yang belum dibaca */
+}
+
+/* Ikon/Gambar Notifikasi */
+.notif-icon-wrapper {
+    width: 48px;
+    height: 48px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 24px;
+    color: white;
+}
+
+/* Warna latar ikon berdasarkan kategori */
+.bg-sistem {
+    background-color: #94A3B8;
+}
+
+.bg-event {
+    background-color: var(--shopee-orange);
+}
+
+.bg-shopping {
+    background-color: #3B82F6;
+}
+
+.bg-shopeefood {
+    background-color: #F59E0B;
+}
+
+/* Konten Teks */
+.notif-content {
+    flex: 1;
+    overflow: hidden;
+}
+
+.notif-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 4px;
+}
+
+.notif-desc {
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.4;
+    margin-bottom: 6px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.notif-time {
+    font-size: 11px;
+    color: #aaa;
+}
+
+/* Status Belum Dibaca (Titik Merah) */
+.unread-dot {
+    width: 8px;
+    height: 8px;
+    background-color: var(--shopee-orange);
+    border-radius: 50%;
+    margin-top: 6px;
+    flex-shrink: 0;
+}
+
+/* Tampilan Kosong */
+.empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 20px;
+    color: #bbb;
+    gap: 12px;
+}
+
+.empty-state i {
+    font-size: 48px;
+}
+
+.empty-state p {
+    font-size: 14px;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopee Redesign - Notifikasi</title>
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/notifications.css">
+</head>
+<body>
+    <!-- Header Halaman Notifikasi (Tanpa Ikon Keranjang & Chat) -->
+    <header class="top-header">
+        <a href="index.html" class="back-btn" aria-label="Kembali">
+            <i class="ph ph-arrow-left"></i>
+        </a>
+        <h1 class="header-title">Notifikasi</h1>
+        <button class="read-all-btn" id="readAllBtn">Baca Semua</button>
+    </header>
+
+    <!-- Bubble / Tab Filter Horizontal -->
+    <nav class="filter-tabs-container">
+        <div class="filter-tabs" id="filterTabs">
+            <button class="filter-bubble active" data-filter="all">ALL</button>
+            <button class="filter-bubble" data-filter="sistem">SISTEM</button>
+            <button class="filter-bubble" data-filter="event">EVENT</button>
+            <button class="filter-bubble" data-filter="shopping">SHOPPING</button>
+            <button class="filter-bubble" data-filter="shopeefood">SHOPEEFOOD</button>
+        </div>
+    </nav>
+
+    <!-- Daftar Notifikasi -->
+    <main class="notification-main">
+        <div class="notification-list" id="notificationList">
+            <!-- Isi notifikasi akan dirender oleh js/notifications.js -->
+        </div>
+        
+        <!-- Tampilan jika tidak ada notifikasi di tab tersebut -->
+        <div class="empty-state" id="emptyState" style="display: none;">
+            <i class="ph ph-bell-slash"></i>
+            <p>Belum ada notifikasi di kategori ini</p>
+        </div>
+    </main>
+
+    <!-- Link JS -->
+    <script src="js/notifications.js"></script>
+</body>
+</html>

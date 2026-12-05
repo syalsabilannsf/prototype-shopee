@@ -1,0 +1,39 @@
+/* css/riwayat.css */
+.empty-history-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.empty-history-state i {
+    font-size: 64px;
+    color: #d1d5db;
+    /* Warna abu-abu icon */
+    margin-bottom: 16px;
+}
+
+.empty-history-state p {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin: 0 0 8px 0;
+}
+
+.empty-history-state span {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 24px;
+}
+
+.btn-belanja {
+    background-color: var(--shopee-orange, #ee4d2d);
+    color: white;
+    padding: 10px 24px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+}

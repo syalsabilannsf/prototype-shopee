@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopee Redesign - Beranda</title>
+    <!-- Phosphor Icons (Vector Icons, No Emoticons) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/home.css" />
+  </head>
+  <body>
+    <!-- 1. Header (Background Orange, Search, Notifikasi, Keranjang, Chat) -->
+    <header class="top-header">
+      <div class="search-container">
+        <i class="ph ph-magnifying-glass search-icon"></i>
+        <input type="text" placeholder="Cari di Shopee..." readonly />
+        <i class="ph ph-camera camera-icon"></i>
+      </div>
+      <div class="header-actions">
+        <!-- Urutan: Notifikasi -> Keranjang -> Chat -->
+        <div class="action-icon">
+          <i class="ph ph-bell"></i>
+          <span class="badge badge-dot"></span>
+        </div>
+        <div class="action-icon">
+          <i class="ph ph-shopping-cart"></i>
+          <span class="badge" id="homeCartBadge">4</span>
+        </div>
+        <div class="action-icon">
+          <i class="ph ph-chat-centered-text"></i>
+          <span class="badge">1</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Background Lengkung Oranye (Curved Background) -->
+    <div class="header-background"></div>
+
+    <main class="main-content">
+      <!-- 2. E-Wallet Section (QRIS, Saldo, Lainnya) -->
+      <section class="wallet-section">
+        <div class="wallet-item qris-item">
+          <i class="ph ph-qr-code text-orange qris-icon"></i>
+        </div>
+        <div class="wallet-divider"></div>
+
+        <div class="wallet-item main-wallet-item" onclick="window.location.href='shopeepay.html'" style="cursor: pointer;">
+    <div class="wallet-icon-wrapper">
+        <i class="ph-fill ph-wallet text-orange"></i>
+    </div>
+    <div class="wallet-text">
+        <span id="saldo-beranda" class="wallet-amount" style="font-weight: 600;">Rp0</span>
+        <span style="font-size: 11px; color: #555;">ShopeePay</span>
+    </div>
+</div>
+        </div>
+        <div class="wallet-divider"></div>
+
+        <div class="wallet-item other-services-item" onclick="window.location.href='services.html'" style="cursor: pointer;">
+          <div class="wallet-icon-wrapper">
+            <i class="ph-fill ph-circles-four text-orange"></i>
+          </div>
+          <div class="wallet-text">
+            <span class="wallet-amount">Lainnya</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Banner Iklan Event (Carousel Auto-Slide) -->
+      <section class="banner-carousel">
+        <div class="carousel-track" id="carouselTrack">
+          <div class="carousel-slide slide-1">
+            <div class="slide-content">
+              <h3>Promo Puncak 11.11</h3>
+              <p>Diskon s/d 90%</p>
+            </div>
+          </div>
+          <div class="carousel-slide slide-2">
+            <div class="slide-content">
+              <h3>Gratis Ongkir Rp0</h3>
+              <p>Ke Seluruh Indonesia</p>
+            </div>
+          </div>
+          <div class="carousel-slide slide-3">
+            <div class="slide-content">
+              <h3>Cashback 50RB</h3>
+              <p>Khusus Pengguna Baru</p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-dots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </section>
+
+      <!-- 4. Katalog Produk (Grid 2x2) -->
+        <section class="product-catalog">
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image placeholder-img">
+                        <img src="img/novel-imprisonment.jpg" alt="Novel Imprisonment Akiyoshi Rikako" />
+                    </div>
+                    <div class="product-info">
+                        <p class="product-title">Novel Imprisonment Akiyoshi Rikako</p>
+                        <p class="product-price">Rp98.940</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image placeholder-img">
+                        <img src="img/simplus-purifier.jpg" alt="Simplus Air Purifier Mini Pemurni Udara" />
+                    </div>
+                    <div class="product-info">
+                        <p class="product-title">Simplus Air Purifier Mini Pemurni Udara</p>
+                        <p class="product-price">Rp1.029.000</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image placeholder-img">
+                        <img src="img/sepatu-bostanten.jpg" alt="BOSTANTEN Polley Shoes Sneakers Wanita" />
+                    </div>
+                    <div class="product-info">
+                        <p class="product-title">BOSTANTEN Polley Shoes Sneakers Wanita</p>
+                        <p class="product-price">Rp242.999</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image placeholder-img">
+                        <img src="img/headset-amino.jpg" alt="AMINO Headset In-Ear Wired Type-C" />
+                    </div>
+                    <div class="product-info">
+                        <p class="product-title">AMINO Headset In-Ear Wired Type-C</p>
+                        <p class="product-price">Rp49.000</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+        <a href="index.html" class="nav-item active" style="text-decoration: none; color: inherit;">
+            <i class="ph-fill ph-house"></i>
+            <span>Beranda</span>
+        </a>
+        <a href="riwayat.html" class="nav-item" style="text-decoration: none; color: inherit;">
+            <i class="ph ph-clock-counter-clockwise"></i>
+            <span>Riwayat</span>
+        </a>
+        <a href="shopeefood.html" class="nav-item" style="text-decoration: none; color: inherit;">
+            <i class="ph ph-fork-knife"></i>
+            <span>ShopeeFood</span>
+        </a>
+        <a href="saya.html" class="nav-item" style="text-decoration: none; color: inherit;">
+            <i class="ph ph-user"></i>
+            <span>Saya</span>
+        </a>
+    </nav>
+
+    <!-- Link JS -->
+    <script src="js/home.js"></script>
+  </body>
+</html>

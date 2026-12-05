@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesanan Saya - Shopee Redesign</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/purchase.css">
+</head>
+<body style="background-color: #f5f5f5; margin: 0;">
+
+    <!-- Header -->
+    <header class="purchase-header">
+        <a href="saya.html" class="back-btn"><i class="ph ph-arrow-left"></i></a>
+        <h1>Pesanan Saya</h1>
+        <div class="header-icons">
+            <a href="search.html" style="color: inherit; text-decoration: none;"><i class="ph ph-magnifying-glass"></i></a>
+            <a href="chat.html" class="icon-badge-wrapper" style="color: inherit; text-decoration: none;">
+                <i class="ph ph-chat-circle-dots"></i>
+                <span class="badge-count">1</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Tab Navigasi -->
+    <nav class="tabs-container">
+        <div class="tab-item" data-tab="to-pay">Belum Bayar</div>
+        <div class="tab-item" data-tab="to-ship">Dikemas <span class="tab-badge" id="badge-to-ship" style="display:none;">0</span></div>
+        <div class="tab-item" data-tab="to-receive">Dikirim <span class="tab-badge" id="badge-to-receive" style="display:none;">0</span></div>
+        <div class="tab-item" data-tab="completed">Selesai</div>
+        <div class="tab-item" data-tab="cancelled">Dibatalkan</div>
+        <div class="tab-item" data-tab="return">Pengembalian</div>
+    </nav>
+
+    <!-- Daftar Pesanan -->
+    <main id="orders-list" class="orders-list"></main>
+
+    <!-- Konten Status Pesanan (Empty State) -->
+    <div id="empty-state" class="empty-state" style="display: none;">
+        <div class="empty-icon">
+            <i class="ph-fill ph-clipboard-text"></i>
+        </div>
+        <p>Belum ada pesanan</p>
+    </div>
+
+    <!-- Modal Bottom Sheet Pelacakan SPX Express -->
+    <div id="tracking-modal" class="track-overlay" style="display: none;">
+        <div class="track-sheet" id="track-sheet">
+            <div class="track-handle"></div>
+
+            <div class="track-header">
+                <div class="track-courier">
+                    <i class="ph-fill ph-truck text-orange"></i>
+                    <span>SPX Express</span>
+                </div>
+                <button type="button" class="track-close-btn" id="close-track-btn">
+                    <i class="ph ph-x"></i>
+                </button>
+            </div>
+            <div class="track-resi" id="track-resi">No. resi SPXID...</div>
+
+            <!-- 4-Step Progress Stepper -->
+            <div class="track-stepper" id="track-stepper">
+                <div class="step-item" data-step="0">
+                    <div class="step-circle"><i class="ph-fill ph-package"></i></div>
+                    <span>Dikemas</span>
+                </div>
+                <div class="step-line" data-line="0"></div>
+                <div class="step-item" data-step="1">
+                    <div class="step-circle"><i class="ph-fill ph-truck"></i></div>
+                    <span>Dikirim</span>
+                </div>
+                <div class="step-line" data-line="1"></div>
+                <div class="step-item" data-step="2">
+                    <div class="step-circle"><i class="ph-fill ph-moped"></i></div>
+                    <span>Diantar</span>
+                </div>
+                <div class="step-line" data-line="2"></div>
+                <div class="step-item" data-step="3">
+                    <div class="step-circle"><i class="ph-fill ph-check-circle"></i></div>
+                    <span>Sampai</span>
+                </div>
+            </div>
+
+            <!-- Status Banner -->
+            <div class="track-status-banner" id="track-status-banner">
+                Status: Dikemas
+            </div>
+
+            <!-- Info Next Step & Countdown -->
+            <div class="track-next-box" id="track-next-box">
+                <div class="next-icon" id="track-next-icon">
+                    <i class="ph ph-truck"></i>
+                </div>
+                <div class="next-content">
+                    <div class="next-title-row">
+                        <strong id="track-next-title">Menuju Dikirim</strong>
+                        <span class="next-countdown" id="track-countdown">±15 detik lagi</span>
+                    </div>
+                    <p id="track-next-desc">Penjual sedang membungkus paket dan menunggu kurir pick-up.</p>
+                </div>
+            </div>
+
+            <!-- Timeline Riwayat Pengiriman -->
+            <div class="track-timeline" id="track-timeline"></div>
+
+            <!-- Tombol Percepat Simulasi -->
+            <div class="track-footer">
+                <button type="button" class="btn-percepat" id="btn-percepat">
+                    <i class="ph-bold ph-fast-forward"></i>
+                    <span>Percepat</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notifikasi -->
+    <div id="track-toast" class="track-toast"></div>
+
+    <!-- Script Logika Pesanan & Simulasi Pengiriman -->
+    <script src="js/purchase.js"></script>
+</body>
+</html>

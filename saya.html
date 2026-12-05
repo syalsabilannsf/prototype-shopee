@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Saya - Shopee Redesign</title>
+    <!-- Font & Icons -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/home.css" />
+    <!-- Untuk bottom nav -->
+    <link rel="stylesheet" href="css/saya.css" />
+  </head>
+  <body style="background-color: #f5f5f5; margin: 0; padding-bottom: 70px">
+    <!-- Profile Header -->
+    <header class="profile-header">
+      <div class="header-top-icons">
+        <a href="settings.html" style="color: inherit; text-decoration: none;">
+    <i class="ph ph-gear"></i>
+</a>
+        <a href="cart.html" class="icon-badge-wrapper">
+          <i class="ph ph-shopping-cart"></i>
+          <span class="badge-count">4</span>
+        </a>
+        <a href="chat.html" class="icon-badge-wrapper">
+          <i class="ph ph-chat-circle-dots"></i>
+          <span class="badge-count">1</span>
+        </a>
+      </div>
+      <div class="user-info">
+        <div class="user-avatar">
+          <i class="ph ph-user"></i>
+        </div>
+        <div class="user-details">
+          <div class="username-row">
+            <h1 class="username">user088965</h1>
+            <a
+              href="member.html"
+              class="member-badge"
+              style="
+                text-decoration: none;
+                color: inherit;
+                display: inline-block;
+              "
+              >Classic ></a
+            >
+          </div>
+          <div class="user-stats">
+            <span><strong>0</strong> Mengikuti</span>
+            <span><strong>0</strong> Pengikut</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- My Purchases (Pesanan Saya) -->
+    <section class="profile-section">
+      <div class="section-header">
+        <h3>Pesanan Saya</h3>
+        <!-- Arahkan ke tab Completed -->
+        <a href="purchase.html?tab=completed" class="view-history"
+          >Lihat Riwayat Pesanan ></a
+        >
+      </div>
+
+      <!-- Bagian Ikon Status Pesanan -->
+      <div class="icon-grid">
+        <a
+          href="purchase.html?tab=to-pay"
+          class="grid-item"
+          style="text-decoration: none; color: inherit"
+        >
+          <i class="ph ph-wallet"></i>
+          <span>Belum Bayar</span>
+        </a>
+
+        <a
+          href="purchase.html?tab=to-ship"
+          class="grid-item"
+          style="text-decoration: none; color: inherit; position: relative;"
+        >
+          <i class="ph ph-package"></i>
+          <span class="badge-count" id="saya-badge-ship" style="display:none; top: 2px; right: 14px;">0</span>
+          <span>Dikemas</span>
+        </a>
+
+        <a
+          href="purchase.html?tab=to-receive"
+          class="grid-item"
+          style="text-decoration: none; color: inherit; position: relative;"
+        >
+          <i class="ph ph-truck"></i>
+          <span class="badge-count" id="saya-badge-receive" style="display:none; top: 2px; right: 14px;">0</span>
+          <span>Dikirim</span>
+        </a>
+
+        <a
+          href="rating.html"
+          class="grid-item"
+          style="text-decoration: none; color: inherit"
+        >
+          <i class="ph ph-star"></i>
+          <span>Beri Penilaian</span>
+        </a>
+      </div>
+    </section>
+
+   <!-- My Wallet (Dompet Saya) -->
+<section class="profile-section">
+    <div class="section-header">
+        <h3>Dompet Saya</h3>
+    </div>
+    
+    <!-- Pastikan tag pembungkus ini ada -->
+    <div class="icon-grid">
+        
+        <!-- 1. ShopeePay -->
+        <a href="shopeepay.html" class="grid-item" style="text-decoration: none; color: inherit;">
+            <i class="ph ph-wallet"></i>
+            <span>ShopeePay</span>
+            <span id="saldo-saya" style="color: #ee4d2d; font-size: 12px; font-weight: 500;">Rp0</span>
+        </a>
+
+        <!-- 2. Koin Shopee -->
+        <div class="grid-item">
+            <i class="ph ph-coin"></i>
+            <span>Koin Shopee</span>
+            <p class="sub-text">0</p>
+        </div>
+
+        <!-- 3. Voucher Saya -->
+        <div class="grid-item">
+            <i class="ph ph-ticket"></i>
+            <span>Voucher Saya</span>
+            <p class="sub-text">0 Voucher</p>
+        </div>
+
+        <!-- 4. Shopee Affiliate -->
+        <div class="grid-item">
+            <i class="ph ph-megaphone"></i>
+            <span>Shopee Affiliate</span>
+            <p class="sub-text">Program</p>
+        </div>
+        
+    </div>
+</section>
+
+      <!-- SPayLater Banner -->
+      <div class="spaylater-banner">
+        <div class="spaylater-info">
+          <div class="spaylater-logo">
+            <span
+              style="
+                color: white;
+                font-weight: 700;
+                background: #ee4d2d;
+                padding: 2px 4px;
+                border-radius: 4px;
+                margin-right: 4px;
+                font-size: 10px;
+              "
+              >S</span
+            >PayLater
+          </div>
+          <p>Aktivasi SPayLater, Limit s.d. 50JT</p>
+        </div>
+        <button class="btn-cek-limit">Cek Limit</button>
+      </div>
+    </section>
+
+    <!-- Support (Bantuan) -->
+    <section class="profile-section list-menu">
+      <div class="list-item">
+        <div class="list-left">
+          <i class="ph ph-question"></i>
+          <span>Pusat Bantuan</span>
+        </div>
+        <i class="ph ph-caret-right"></i>
+      </div>
+      <div class="list-item">
+        <div class="list-left">
+          <i class="ph ph-headphones"></i>
+          <span>Chat dengan CS Shopee</span>
+        </div>
+        <i class="ph ph-caret-right"></i>
+      </div>
+    </section>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+      <a
+        href="index.html"
+        class="nav-item"
+        style="text-decoration: none; color: inherit"
+      >
+        <i class="ph ph-house"></i>
+        <span>Beranda</span>
+      </a>
+      <a
+        href="riwayat.html"
+        class="nav-item"
+        style="text-decoration: none; color: inherit"
+      >
+        <i class="ph ph-clock-counter-clockwise"></i>
+        <span>Riwayat</span>
+      </a>
+      <a
+        href="shopeefood.html"
+        class="nav-item"
+        style="text-decoration: none; color: inherit"
+      >
+        <i class="ph ph-fork-knife"></i>
+        <span>ShopeeFood</span>
+      </a>
+      <a
+        href="saya.html"
+        class="nav-item active"
+        style="text-decoration: none; color: inherit"
+      >
+        <i class="ph-fill ph-user"></i>
+        <span>Saya</span>
+      </a>
+    </nav>
+
+    <script>
+        // Sinkronisasi saldo & badge pesanan dari Local Storage ke halaman Saya
+        document.addEventListener('DOMContentLoaded', function() {
+            let saldo = parseInt(localStorage.getItem('shopee_saldo')) || 0;
+            let elemenSaldo = document.getElementById('saldo-saya');
+            if (elemenSaldo) {
+                elemenSaldo.textContent = 'Rp' + saldo.toLocaleString('id-ID');
+                // Jika 0 tetap merah, jika ada saldo warnanya netral
+                elemenSaldo.style.color = saldo === 0 ? '#ee4d2d' : '#333';
+            }
+
+            // Sinkronisasi status pesanan aktif
+            const orders = JSON.parse(localStorage.getItem('shopee_orders')) || [];
+            const now = Date.now();
+            const STEP_MS = 15000;
+            let changed = false;
+            orders.forEach(o => {
+                while (o.stage < 3 && now - o.lastUpdatedAt >= STEP_MS) {
+                    o.stage += 1;
+                    o.lastUpdatedAt += STEP_MS;
+                    changed = true;
+                }
+            });
+            if (changed) localStorage.setItem('shopee_orders', JSON.stringify(orders));
+
+            const shipCount = orders.filter(o => o.stage === 0).length;
+            const receiveCount = orders.filter(o => o.stage === 1 || o.stage === 2).length;
+            const bShip = document.getElementById('saya-badge-ship');
+            const bRec = document.getElementById('saya-badge-receive');
+            if (bShip && shipCount > 0) {
+                bShip.textContent = shipCount;
+                bShip.style.display = 'flex';
+            }
+            if (bRec && receiveCount > 0) {
+                bRec.textContent = receiveCount;
+                bRec.style.display = 'flex';
+            }
+        });
+    </script>
+  </body>
+</html>

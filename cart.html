@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopee Redesign - Keranjang Saya</title>
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/cart.css">
+</head>
+<body>
+    <!-- Header Keranjang -->
+    <header class="cart-header">
+        <a href="index.html" class="back-btn" aria-label="Kembali">
+            <i class="ph ph-arrow-left"></i>
+        </a>
+        <h1 class="header-title">Keranjang Saya <span id="cartHeaderCount">(4)</span></h1>
+        <button class="edit-btn" id="editCartBtn">Ubah</button>
+    </header>
+
+    <!-- Daftar Barang per Toko -->
+    <main class="cart-main" id="cartContainer">
+        <!-- Item keranjang dirender oleh js/cart.js -->
+    </main>
+
+    <!-- Bottom Checkout / Delete Bar -->
+    <footer class="cart-footer">
+        <!-- Baris Voucher -->
+        <div class="voucher-row" id="voucherRow">
+            <div class="voucher-left">
+                <!-- Ikon akan berubah via JS -->
+                <div id="voucherIconContainer" class="v-icon-container">
+                    <i class="ph ph-ticket text-orange"></i>
+                </div>
+                <span>Voucher Shopee</span>
+            </div>
+            <div class="voucher-right" id="voucherStatusDisplay">
+                <span class="voucher-hint">Min. belanja Rp30rb</span>
+                <i class="ph ph-caret-right"></i>
+            </div>
+        </div>
+
+        <!-- Baris Koin -->
+        <div class="coins-row">
+            <div class="coins-left">
+                <i class="ph-fill ph-currency-circle-dollar text-yellow"></i>
+                <span class="coins-text">Tukarkan 0 Koin Shopee</span>
+                <i class="ph-fill ph-question text-muted"></i>
+            </div>
+            <!-- ... sisa kode coins-right -->
+            <div class="coins-right">
+                <label class="toggle-switch">
+                    <input type="checkbox" disabled>
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+
+        <div class="checkout-bar">
+            <label class="select-all-label">
+                <input type="checkbox" id="selectAllCheckbox" class="custom-checkbox">
+                <span>Semua</span>
+            </label>
+
+            <!-- Aksi Normal -->
+            <div class="checkout-right" id="normalActionGroup">
+                <div class="total-info">
+                    <div class="total-main-row">
+                        <span class="total-label">Total</span>
+                        <span class="total-price" id="totalPriceDisplay">Rp0</span>
+                    </div>
+                    <span class="saved-label" id="savedAmountDisplay" style="display: none;">Hemat Rp0</span>
+                </div>
+                <button class="checkout-btn" id="checkoutBtn" disabled>
+                    Checkout (<span id="selectedCountDisplay">0</span>)
+                </button>
+            </div>
+
+            <!-- Aksi Mode Edit -->
+            <div class="edit-right" id="editActionGroup" style="display: none;">
+                <button class="delete-selected-btn" id="deleteSelectedBtn" disabled>
+                    Hapus (<span id="deleteCountDisplay">0</span>)
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal / Bottom Sheet Voucher Bersih -->
+    <div class="modal-backdrop" id="voucherModal" style="display: none;">
+        <div class="voucher-sheet">
+            <div class="sheet-header">
+                <h3>Pilih Voucher Shopee</h3>
+                <button class="close-sheet-btn" id="closeVoucherModal">
+                    <i class="ph ph-x"></i>
+                </button>
+            </div>
+            <p class="sheet-subtitle">Otomatis aktif jika belanja minimal Rp30.000</p>
+
+            <div class="voucher-options">
+                <!-- Voucher 1: Gratis Ongkir -->
+                <label class="voucher-card" id="cardFreeShip">
+                    <div class="voucher-badge-box bg-teal">
+                        <i class="ph-fill ph-truck"></i>
+                        <span>ONGKIR</span>
+                    </div>
+                    <div class="voucher-card-info">
+                        <div class="v-title">Gratis Ongkir</div>
+                        <div class="v-desc">Min. belanja Rp30.000</div>
+                        <div class="v-status" id="statusFreeShip">Belum memenuhi syarat</div>
+                    </div>
+                    <input type="checkbox" id="cbFreeShip" class="custom-checkbox">
+                </label>
+
+                <!-- Voucher 2: Diskon 15% Pembelian Pertama -->
+                <label class="voucher-card" id="cardFirstDisc">
+                    <div class="voucher-badge-box bg-orange-soft">
+                        <i class="ph-fill ph-percent"></i>
+                        <span>NEW USER</span>
+                    </div>
+                    <div class="voucher-card-info">
+                        <div class="v-title">Diskon 15% Pembelian Pertama</div>
+                        <div class="v-desc">Min. belanja Rp30.000 • Maks. Rp50rb</div>
+                        <div class="v-status" id="statusFirstDisc">Belum memenuhi syarat</div>
+                    </div>
+                    <input type="checkbox" id="cbFirstDisc" class="custom-checkbox">
+                </label>
+            </div>
+
+            <button class="confirm-voucher-btn" id="confirmVoucherBtn">OK</button>
+        </div>
+    </div>
+
+    <!-- Link JS -->
+    <script src="js/cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopee Redesign - ShopeeFood</title>
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/shopeefood.css">
+</head>
+<body>
+    <!-- 1. Header Konsisten (Background Orange, Search Putih, Ikon Putih) -->
+    <header class="top-header">
+        <div class="search-container">
+            <i class="ph ph-magnifying-glass search-icon"></i>
+            <input type="text" placeholder="Cari makanan & resto..." readonly>
+        </div>
+        <div class="header-actions">
+            <!-- Keranjang Khusus Makanan -->
+            <div class="action-icon" id="foodCartBtn" title="Pesanan Makanan">
+                <i class="ph ph-shopping-bag"></i>
+                <span class="badge">2</span>
+            </div>
+            <!-- Chat Khusus Driver/Resto -->
+            <div class="action-icon" id="foodChatBtn" title="Chat Driver">
+                <i class="ph ph-chat-centered-text"></i>
+                <span class="badge badge-dot"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Background Lengkung Oranye (Konsisten dengan Beranda) -->
+    <div class="header-background"></div>
+
+    <main class="main-content">
+        <!-- 2. Menu Cepat Kategori Makanan (Card Putih Melengkung di atas Lengkung Oranye) -->
+        <section class="food-categories-card">
+            <div class="category-item active" data-filter="all">
+                <div class="category-icon-wrapper bg-orange-light">
+                    <i class="ph-fill ph-fire text-orange"></i>
+                </div>
+                <span>Terlaris</span>
+            </div>
+            <div class="category-item" data-filter="promo">
+                <div class="category-icon-wrapper bg-orange-light">
+                    <i class="ph-fill ph-ticket text-orange"></i>
+                </div>
+                <span>Promo</span>
+            </div>
+            <div class="category-item" data-filter="fastfood">
+                <div class="category-icon-wrapper bg-orange-light">
+                    <i class="ph-fill ph-hamburger text-orange"></i>
+                </div>
+                <span>Cepat Saji</span>
+            </div>
+            <div class="category-item" data-filter="drink">
+                <div class="category-icon-wrapper bg-orange-light">
+                    <i class="ph-fill ph-coffee text-orange"></i>
+                </div>
+                <span>Minuman</span>
+            </div>
+        </section>
+
+        <!-- 3. Banner Promo ShopeeFood (Solid Color Tanpa Gradasi) -->
+        <section class="food-banner">
+            <div class="banner-content">
+                <h3>Diskon Ongkir s/d 10RB</h3>
+                <p>Makan hemat setiap hari di ShopeeFood!</p>
+            </div>
+            <i class="ph-fill ph-moped banner-bg-icon"></i>
+        </section>
+
+        <!-- 4. Daftar Restoran Terdekat -->
+        <section class="resto-section">
+            <div class="section-header-row">
+                <h2 class="section-title">Resto Sekitarmu</h2>
+                <span class="section-sub">Palembang</span>
+            </div>
+            <div class="resto-list" id="restoList">
+                <!-- Resto 1 -->
+                <div class="resto-card" data-category="drink promo">
+                    <div class="resto-image placeholder-img">
+                        <img src="img/mixue.jpg" alt="Mixue, Kampus" />
+                    </div>
+                    <div class="resto-info">
+                        <h4 class="resto-name">Mixue, Kampus</h4>
+                        <div class="resto-meta">
+                            <span class="rating"><i class="ph-fill ph-star"></i> 4.8</span>
+                            <span class="dot-divider">•</span>
+                            <span class="distance">1.2 km</span>
+                            <span class="dot-divider">•</span>
+                            <span class="distance">15 mnt</span>
+                        </div>
+                        <div class="resto-promo">
+                            <i class="ph-fill ph-tag"></i> Diskon 20%
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Resto 2 -->
+                <div class="resto-card" data-category="fastfood promo">
+                    <div class="resto-image placeholder-img">
+                        <img src="img/ayam-geprek.jpg" alt="Ayam Geprek Bensu, Palembang" />
+                    </div>
+                    <div class="resto-info">
+                        <h4 class="resto-name">Ayam Geprek Bensu, Palembang</h4>
+                        <div class="resto-meta">
+                            <span class="rating"><i class="ph-fill ph-star"></i> 4.6</span>
+                            <span class="dot-divider">•</span>
+                            <span class="distance">2.5 km</span>
+                            <span class="dot-divider">•</span>
+                            <span class="distance">22 mnt</span>
+                        </div>
+                        <div class="resto-promo">
+                            <i class="ph-fill ph-tag"></i> Gratis Ongkir
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Resto 3 -->
+                <div class="resto-card" data-category="drink">
+                    <div class="resto-image placeholder-img">
+                        <img src="img/kopi-kenangan.jpg" alt="Kopi Kenangan, Mall" />
+                    </div>
+                    <div class="resto-info">
+                        <h4 class="resto-name">Kopi Kenangan, Mall</h4>
+                        <div class="resto-meta">
+                            <span class="rating"><i class="ph-fill ph-star"></i> 4.9</span>
+                            <span class="dot-divider">•</span>
+                            <span class="distance">3.1 km</span>
+                            <span class="dot-divider">•</span>
+                            <span class="distance">25 mnt</span>
+                        </div>
+                        <div class="resto-promo resto-promo-neutral">
+                            <i class="ph ph-clock"></i> Buka sampai 22:00
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+        <a href="index.html" class="nav-item" style="text-decoration: none; color: inherit;">
+            <i class="ph ph-house"></i>
+            <span>Beranda</span>
+        </a>
+        <a href="riwayat.html" class="nav-item" style="text-decoration: none; color: inherit;">
+            <i class="ph ph-clock-counter-clockwise"></i>
+            <span>Riwayat</span>
+        </a>
+        <a href="shopeefood.html" class="nav-item active" style="text-decoration: none; color: inherit;">
+            <i class="ph-fill ph-fork-knife"></i>
+            <span>ShopeeFood</span>
+        </a>
+        <a href="saya.html" class="nav-item" style="text-decoration: none; color: inherit;">
+            <i class="ph ph-user"></i>
+            <span>Saya</span>
+        </a>
+    </nav>
+
+    <!-- Link JS -->
+    <script src="js/shopeefood.js"></script>
+</body>
+</html>

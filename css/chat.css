@@ -1,0 +1,275 @@
+/* Header Chat */
+.top-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 60px;
+    background-color: var(--bg-light);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    border-bottom: 1px solid var(--border-color);
+    z-index: 100;
+}
+
+.back-btn {
+    color: var(--shopee-orange);
+    font-size: 24px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+.header-title {
+    font-size: 17px;
+    font-weight: 600;
+    color: #222;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.header-action-btn {
+    background: none;
+    border: none;
+    color: var(--shopee-orange);
+    font-size: 26px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+/* Area Daftar Chat */
+.chat-main {
+    margin-top: 60px;
+    padding-bottom: 20px;
+    background-color: var(--bg-light);
+    min-height: calc(100vh - 60px);
+}
+
+.chat-item {
+    display: flex;
+    gap: 12px;
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--border-color);
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.chat-item:active {
+    background-color: #fafafa;
+}
+
+/* Avatar Toko */
+.avatar-wrapper {
+    position: relative;
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+}
+
+.avatar {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background-color: #f5f5f5;
+    border: 1px solid #eaeaea;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: #bbb;
+    overflow: hidden;
+}
+
+/* Badge Shopee Mall & Preferred (Posisi bawah tengah avatar) */
+.verified-badge {
+    position: absolute;
+    bottom: -4px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 8.5px;
+    border-radius: 3px;
+    padding: 1.5px 4px;
+    font-weight: 700;
+    border: 1px solid white;
+    white-space: nowrap;
+    line-height: 1;
+}
+
+.badge-mall {
+    background-color: #D0011B;
+    /* Merah pekat khas Shopee Mall */
+}
+
+.badge-preferred {
+    background-color: var(--shopee-orange);
+    /* Oranye khas Preferred / Preferred+ */
+}
+
+/* Konten Chat */
+.chat-content {
+    flex: 1;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.chat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.shop-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: #222;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.chat-time {
+    font-size: 11px;
+    color: #aaa;
+    flex-shrink: 0;
+    margin-left: 8px;
+}
+
+.chat-preview-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chat-preview {
+    font-size: 13px;
+    color: var(--text-muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Angka Chat Belum Dibaca */
+.unread-badge {
+    background-color: var(--shopee-orange);
+    color: white;
+    font-size: 10px;
+    font-weight: 700;
+    height: 18px;
+    min-width: 18px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 5px;
+    margin-left: 8px;
+}
+
+/* Tampilan Kosong */
+.empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 20px;
+    color: #bbb;
+    gap: 12px;
+}
+
+.empty-state i {
+    font-size: 48px;
+}
+
+.empty-state p {
+    font-size: 14px;
+}
+
+/* --- Tambahan Baru: Search Bar & Dropdown --- */
+
+/* Dropdown Menu Titik Tiga */
+.header-dropdown-wrapper {
+    position: relative;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    margin-top: 8px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border: 1px solid var(--border-color);
+    width: 180px;
+    overflow: hidden;
+    z-index: 101;
+}
+
+.dropdown-menu button {
+    width: 100%;
+    text-align: left;
+    background: none;
+    border: none;
+    padding: 12px 16px;
+    font-size: 13px;
+    color: #333;
+    font-family: inherit;
+    cursor: pointer;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.dropdown-menu button:last-child {
+    border-bottom: none;
+}
+
+.dropdown-menu button:active {
+    background-color: #f5f5f5;
+}
+
+/* Kolom Pencarian Nama Toko */
+.chat-search-container {
+    position: fixed;
+    top: 60px;
+    left: 0;
+    right: 0;
+    background-color: white;
+    padding: 10px 16px;
+    border-bottom: 1px solid var(--border-color);
+    z-index: 99;
+}
+
+.chat-search-box {
+    display: flex;
+    align-items: center;
+    background-color: #f5f5f5;
+    border-radius: 6px;
+    padding: 8px 12px;
+    gap: 8px;
+}
+
+.chat-search-box i {
+    color: var(--text-muted);
+    font-size: 18px;
+}
+
+.chat-search-box input {
+    border: none;
+    background: transparent;
+    outline: none;
+    font-family: inherit;
+    font-size: 13px;
+    flex: 1;
+}
+
+/* Update Margin Konten Utama karena ada search bar */
+.chat-main {
+    margin-top: 115px;
+    /* Turun dari 60px menjadi 115px */
+}

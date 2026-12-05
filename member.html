@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopee Member</title>
+    <!-- Font & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/member.css">
+</head>
+<body style="background-color: #f5f5f5; margin: 0; padding-bottom: 30px;">
+
+    <!-- Header (Hanya tombol kembali yang aktif) -->
+    <header class="member-header">
+        <a href="saya.html" class="back-btn"><i class="ph ph-arrow-left"></i></a>
+        <h1>Shopee Member</h1>
+        <div class="header-right">
+            <i class="ph ph-ticket"></i>
+            <i class="ph ph-question"></i>
+        </div>
+    </header>
+
+    <!-- Banner Classic Tier -->
+    <div class="tier-banner">
+        <div class="tier-info">
+            <h2>CLASSIC</h2>
+            <span>See all tiers ></span>
+        </div>
+        <p class="member-name">user088965</p>
+    </div>
+
+    <!-- Kartu Progress Menuju Silver -->
+    <div class="progress-card">
+        <!-- Progress Pesanan (Selalu Tampil) -->
+        <div class="progress-row">
+            <div class="progress-text"><strong>5 more order(s)</strong></div>
+            <div class="tier-target">
+                <span>Silver</span>
+                <i class="ph-fill ph-shield-check"></i>
+            </div>
+        </div>
+        <div class="progress-bar-container"><div class="progress-bar" style="width: 20%;"></div></div>
+        
+        <!-- Bagian Dropdown (Bisa disembunyikan/ditampilkan) -->
+        <div id="extra-progress" style="display: none;">
+            <div class="progress-or">Or</div>
+            
+            <div class="progress-row">
+                <div class="progress-text"><strong>Rp500.000 purchase more</strong></div>
+                <div class="tier-target">
+                    <span>Silver</span>
+                    <i class="ph-fill ph-shield-check"></i>
+                </div>
+            </div>
+            <div class="progress-bar-container"><div class="progress-bar" style="width: 0%;"></div></div>
+        </div>
+
+        <!-- Tombol Buka Tutup -->
+        <div class="toggle-container" onclick="toggleDropdown()">
+            <i class="ph ph-caret-down" id="toggle-icon"></i>
+        </div>
+        
+        <div class="progress-footer">
+            <p>Unlock Silver by completing either order or spend criteria before 31.12.2026</p>
+            <span>Details ></span>
+        </div>
+    </div>
+
+    <!-- Script untuk efek buka tutup dropdown -->
+    <script>
+        function toggleDropdown() {
+            var extra = document.getElementById("extra-progress");
+            var icon = document.getElementById("toggle-icon");
+            if (extra.style.display === "none") {
+                extra.style.display = "block";
+                icon.classList.replace("ph-caret-down", "ph-caret-up");
+            } else {
+                extra.style.display = "none";
+                icon.classList.replace("ph-caret-up", "ph-caret-down");
+            }
+        }
+    </script>
+
+    <!-- Voucher Member -->
+    <div class="section-container">
+        <h3 class="section-title">Your Member Vouchers</h3>
+        <div class="voucher-card">
+            <div class="voucher-left">
+                <span class="tier-tag">Classic</span>
+                <i class="ph-fill ph-star"></i>
+                <p>SHOPEE MEMBER</p>
+                <small>SEMUA KATEGORI</small>
+            </div>
+            <div class="voucher-right">
+                <div class="voucher-details">
+                    <h4>2X Gratis Ongkir</h4>
+                    <p>Min. spend Rp0</p>
+                    <small>Valid Till 30.11.2026</small>
+                </div>
+                <button class="btn-claim">Claim</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Member Benefit -->
+    <div class="section-container">
+        <h3 class="section-title">Your Member Benefit</h3>
+        <div class="benefit-card">
+            <div class="benefit-icon"><i class="ph-fill ph-star"></i></div>
+            <div class="benefit-text">
+                <h4>Brand Membership</h4>
+                <p>Kumpulkan poin & nikmati keuntungann...</p>
+            </div>
+            <i class="ph ph-caret-right"></i>
+        </div>
+    </div>
+
+</body>
+</html>

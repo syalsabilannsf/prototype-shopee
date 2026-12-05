@@ -1,0 +1,95 @@
+/* Header All Products & Services */
+.services-header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    padding: 14px 16px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.services-header .back-btn {
+    color: #ee4d2d;
+    font-size: 22px;
+    text-decoration: none;
+    margin-right: 16px;
+    display: flex;
+    align-items: center;
+}
+
+.services-header h1 {
+    font-size: 17px;
+    font-weight: 500;
+    color: #222;
+    margin: 0;
+}
+
+.services-main {
+    padding-bottom: 24px;
+    background-color: #fff;
+}
+
+/* Section Divider Bar */
+.section-bar {
+    background-color: #f4f4f4;
+    color: #666;
+    font-size: 13.5px;
+    font-weight: 500;
+    padding: 10px 16px;
+}
+
+/* Grid 4 Kolom */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px 8px;
+    padding: 16px 12px 20px;
+    background-color: #fff;
+}
+
+.service-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 7px;
+    cursor: pointer;
+    text-decoration: none;
+    color: #333;
+    transition: transform 0.15s ease;
+}
+
+.service-item:active {
+    transform: scale(0.95);
+}
+
+.service-icon-box {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background-color: #fff;
+    border: 1px solid #ececec;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+}
+
+.service-item span {
+    font-size: 11px;
+    line-height: 1.3;
+    color: #333;
+    max-width: 78px;
+    word-break: break-word;
+}
+
+/* Warna Ikon */
+.text-orange { color: #ee4d2d; }
+.text-blue { color: #1d6ef5; }
+.text-red { color: #d0011b; }
+.text-teal { color: #14b8a6; }
+.text-amber { color: #f59e0b; }
+.text-navy { color: #1e293b; }

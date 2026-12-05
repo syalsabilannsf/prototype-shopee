@@ -1,0 +1,334 @@
+/* Header Atas (Fixed, Rounded Search) */
+.top-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 60px;
+    background-color: var(--shopee-orange);
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+    z-index: 100;
+}
+
+.search-container {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    background-color: var(--bg-light);
+    border-radius: 8px;
+    /* Lebih rounded/modern */
+    padding: 8px 12px;
+    margin-right: 16px;
+}
+
+.search-container input {
+    border: none;
+    background: transparent;
+    flex: 1;
+    margin: 0 8px;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.search-icon,
+.camera-icon {
+    font-size: 20px;
+    color: var(--text-muted);
+}
+
+.header-actions {
+    display: flex;
+    gap: 16px;
+    color: var(--bg-light);
+    font-size: 26px;
+}
+
+.action-icon {
+    position: relative;
+    cursor: pointer;
+}
+
+/* Badge Notifikasi */
+.badge {
+    position: absolute;
+    top: -4px;
+    right: -8px;
+    background-color: white;
+    color: var(--shopee-orange);
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 5px;
+    border-radius: 10px;
+    border: 1px solid var(--shopee-orange);
+    line-height: 1;
+}
+
+.badge-dot {
+    width: 8px;
+    height: 8px;
+    padding: 0;
+    top: 0;
+    right: 0;
+    border-radius: 50%;
+}
+
+/* Latar Belakang Lengkung */
+/* Latar Belakang Lengkung (Warna Solid Soft Orange, Tanpa Gradasi) */
+.header-background {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    height: 45px;
+    background-color: var(--shopee-orange);
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    z-index: 1;
+}
+
+/* Konten Utama */
+.main-content {
+    position: relative;
+    z-index: 10;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding: 70px 16px 80px;
+}
+
+/* Wallet Section */
+.wallet-section {
+    display: flex;
+    align-items: center;
+    background-color: var(--bg-light);
+    border-radius: 12px;
+    padding: 12px 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    margin-bottom: 16px;
+}
+
+.wallet-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.qris-item {
+    padding-right: 12px;
+}
+
+.qris-icon {
+    font-size: 26px;
+    border: 1.5px dashed var(--shopee-orange);
+    border-radius: 6px;
+    padding: 2px;
+}
+
+.main-wallet-item {
+    flex: 1;
+    padding: 0 12px;
+}
+
+.other-services-item {
+    padding-left: 12px;
+}
+
+.wallet-icon-wrapper i {
+    font-size: 24px;
+}
+
+.wallet-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.wallet-amount {
+    font-size: 15px;
+    font-weight: 700;
+    color: #222;
+}
+
+.wallet-label {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 2px;
+}
+
+.wallet-divider {
+    width: 1px;
+    height: 36px;
+    background-color: var(--border-color);
+}
+
+/* Banner Carousel Event */
+.banner-carousel {
+    position: relative;
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.carousel-track {
+    display: flex;
+    transition: transform 0.4s ease-in-out;
+}
+
+.carousel-slide {
+    min-width: 100%;
+    height: 120px;
+}
+
+/* Warna Gradient untuk Iklan Fiktif */
+/* Warna Solid Modern untuk Iklan Event (Tanpa Gradasi) */
+.slide-1 {
+    background-color: #F26444;
+}
+
+.slide-2 {
+    background-color: #3B82F6;
+}
+
+.slide-3 {
+    background-color: #10B981;
+}
+
+.slide-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+    height: 100%;
+    color: white;
+}
+
+.slide-content h3 {
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+
+.slide-content p {
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+.carousel-dots {
+    position: absolute;
+    bottom: 8px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+}
+
+.dot {
+    width: 6px;
+    height: 6px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    transition: all 0.3s;
+}
+
+.dot.active {
+    background-color: white;
+    width: 12px;
+    border-radius: 4px;
+}
+
+/* Katalog Produk (Rounded UI) */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.product-card {
+    background-color: var(--bg-light);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    cursor: pointer;
+}
+
+.placeholder-img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background-color: #f0f0f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.product-placeholder-icon {
+    font-size: 48px;
+    opacity: 0.3;
+}
+
+.product-info {
+    padding: 12px;
+}
+
+.product-title {
+    font-size: 13px;
+    line-height: 1.4;
+    margin-bottom: 8px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.product-price {
+    color: var(--shopee-orange);
+    font-weight: 700;
+    font-size: 15px;
+}
+
+/* Bottom Navigation */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 60px;
+    background-color: var(--bg-light);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-top: 1px solid var(--border-color);
+    z-index: 100;
+    padding-bottom: env(safe-area-inset-bottom);
+    /* Support iPhone notch */
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    color: var(--text-muted);
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.nav-item.active {
+    color: var(--shopee-orange);
+}
+
+.nav-item i {
+    font-size: 24px;
+}

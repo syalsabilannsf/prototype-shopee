@@ -1,0 +1,284 @@
+/* Header */
+.spay-header {
+    background-color: #ee4d2d;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 16px;
+}
+
+.spay-header .back-btn {
+    color: white;
+    font-size: 24px;
+    margin-right: 16px;
+    text-decoration: none;
+}
+
+.spay-header h1 {
+    font-size: 18px;
+    font-weight: 500;
+    margin: 0;
+}
+
+/* Kartu Saldo */
+.spay-card {
+    background-color: white;
+    margin: 16px;
+    border-radius: 8px;
+    padding: 24px 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.spay-balance-info .spay-logo {
+    color: #ee4d2d;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.spay-balance-info h2 {
+    margin: 0;
+    font-size: 32px;
+    transition: color 0.3s ease;
+}
+
+.spay-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.spay-balance-info .spay-logo {
+    color: #ee4d2d;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+.reset-saldo-btn {
+    background-color: #f5f5f5;
+    border: 1px solid #e0e0e0;
+    border-radius: 14px;
+    padding: 4px 10px;
+    font-size: 11px;
+    color: #666;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.reset-saldo-btn:active {
+    background-color: #ffeae6;
+    border-color: #ee4d2d;
+    color: #ee4d2d;
+}
+
+/* 4 Menu Utama */
+.spay-menus {
+    background-color: white;
+    margin: 16px;
+    border-radius: 8px;
+    padding: 20px 16px;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.spay-menu-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    flex: 1;
+}
+
+.spay-menu-item.disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.menu-icon {
+    width: 44px;
+    height: 44px;
+    border: 1.5px solid #ee4d2d;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ee4d2d;
+    font-size: 24px;
+    transition: background-color 0.2s;
+}
+
+.spay-menu-item:not(.disabled):active .menu-icon {
+    background-color: #ffeae6;
+}
+
+.spay-menu-item span {
+    font-size: 12px;
+    color: #333;
+    font-weight: 500;
+}
+
+/* Modal Bottom Sheet Isi Saldo */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.modal-overlay.show {
+    display: flex;
+}
+
+.topup-sheet {
+    background-color: #fff;
+    width: 100%;
+    max-width: 480px;
+    border-radius: 16px 16px 0 0;
+    padding: 20px;
+    box-sizing: border-box;
+    animation: slideUp 0.25s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(100%);
+    }
+
+    to {
+        transform: translateY(0);
+    }
+}
+
+.sheet-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+}
+
+.sheet-header h3 {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: #777;
+    cursor: pointer;
+}
+
+.sheet-label {
+    font-size: 13px;
+    color: #555;
+    margin: 0 0 10px 0;
+    font-weight: 500;
+}
+
+/* Grid Pilihan Nominal */
+.nominal-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.nominal-btn {
+    padding: 12px 8px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background-color: #fff;
+    color: #333;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s;
+}
+
+.nominal-btn.active {
+    border-color: #ee4d2d;
+    background-color: #fff5f3;
+    color: #ee4d2d;
+    font-weight: 600;
+}
+
+/* Input Manual */
+.custom-input-wrapper {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 10px 12px;
+    margin-bottom: 6px;
+}
+
+.custom-input-wrapper:focus-within {
+    border-color: #ee4d2d;
+}
+
+.rp-prefix {
+    font-weight: 600;
+    color: #333;
+    margin-right: 8px;
+    font-size: 16px;
+}
+
+.custom-input-wrapper input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* Pesan Error */
+.error-msg {
+    color: #ee4d2d;
+    font-size: 12px;
+    margin: 0 0 16px 0;
+    display: none;
+}
+
+.error-msg.visible {
+    display: block;
+}
+
+/* Tombol Konfirmasi */
+.confirm-topup-btn {
+    width: 100%;
+    padding: 14px;
+    background-color: #ee4d2d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+.confirm-topup-btn:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}

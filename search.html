@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopee Redesign - Pencarian</title>
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/search.css">
+</head>
+<body>
+    <!-- Header Pencarian -->
+    <header class="search-header">
+        <a href="index.html" class="back-btn" aria-label="Kembali">
+            <i class="ph ph-arrow-left"></i>
+        </a>
+        <div class="search-input-box">
+            <input type="text" id="searchInput" placeholder="Ketik barang yang dicari..." autofocus>
+            <i class="ph ph-x-circle clear-input-btn" id="clearInputBtn" style="display: none;"></i>
+            <div class="input-icons">
+                <i class="ph ph-camera"></i>
+                <i class="ph ph-microphone"></i>
+            </div>
+        </div>
+        <button class="search-submit-btn" id="searchSubmitBtn">Cari</button>
+    </header>
+
+    <!-- Konten Utama: Daftar Search History (Maksimal 10 Baris) -->
+    <main class="search-main">
+        <div class="history-header">
+            <span class="history-title">Riwayat Pencarian</span>
+            <button class="clear-all-btn" id="clearAllBtn">Hapus Semua</button>
+        </div>
+
+        <ul class="history-list" id="historyList">
+            <!-- Daftar riwayat akan di-render otomatis oleh js/search.js -->
+        </ul>
+
+        <!-- Tampilan jika riwayat kosong -->
+        <div class="empty-history" id="emptyHistory" style="display: none;">
+            <i class="ph ph-clock-counter-clockwise"></i>
+            <p>Belum ada riwayat pencarian</p>
+        </div>
+    </main>
+
+    <!-- Link JS -->
+    <script src="js/search.js"></script>
+</body>
+</html>

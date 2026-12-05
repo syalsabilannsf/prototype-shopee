@@ -1,0 +1,461 @@
+/* Header */
+.co-header {
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    padding: 16px;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+}
+
+.co-header .back-btn {
+    color: #ee4d2d;
+    font-size: 24px;
+    margin-right: 16px;
+    text-decoration: none;
+}
+
+.co-header h1 {
+    font-size: 18px;
+    font-weight: 500;
+    margin: 0;
+    color: #333;
+}
+
+.text-orange {
+    color: #ee4d2d;
+}
+
+.text-muted {
+    color: #888;
+}
+
+.text-danger {
+    color: #ee4d2d;
+}
+
+/* Card Umum */
+.co-card {
+    background-color: #fff;
+    padding: 14px 16px;
+    margin-bottom: 10px;
+}
+
+/* Alamat */
+.address-section {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 0;
+}
+
+.addr-icon {
+    font-size: 18px;
+    margin-top: 2px;
+}
+
+.addr-content {
+    flex: 1;
+    font-size: 13px;
+}
+
+.addr-user {
+    color: #333;
+    margin-bottom: 4px;
+}
+
+.addr-user span {
+    color: #666;
+    font-size: 12px;
+}
+
+.addr-text {
+    margin: 0;
+    color: #555;
+    line-height: 1.4;
+    font-size: 12px;
+}
+
+.address-stripe {
+    height: 3px;
+    background: repeating-linear-gradient(45deg,
+            #ee4d2d,
+            #ee4d2d 12px,
+            #fff 12px,
+            #fff 20px,
+            #2673dd 20px,
+            #2673dd 32px,
+            #fff 32px,
+            #fff 40px);
+    margin-bottom: 10px;
+}
+
+/* Produk */
+.shop-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.badge-mall {
+    background-color: #d0011b;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 5px;
+    border-radius: 2px;
+}
+
+.product-row {
+    display: flex;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #f2f2f2;
+}
+
+.product-thumb {
+    width: 68px;
+    height: 68px;
+    background-color: #f9f9f9;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    color: #999;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.product-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.product-info {
+    flex: 1;
+}
+
+.product-title {
+    font-size: 13px;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+.product-variant {
+    font-size: 12px;
+    color: #777;
+    background-color: #f5f5f5;
+    display: inline-block;
+    padding: 2px 6px;
+    border-radius: 3px;
+    margin-bottom: 8px;
+}
+
+.product-variant.out-of-stock {
+    background-color: #ffeae6;
+    color: #ee4d2d;
+    font-weight: 500;
+}
+
+.product-price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price-final {
+    font-size: 14px;
+    font-weight: 600;
+    color: #ee4d2d;
+}
+
+.price-strike {
+    font-size: 11px;
+    color: #999;
+    text-decoration: line-through;
+    margin-left: 4px;
+}
+
+.product-qty {
+    font-size: 12px;
+    color: #666;
+}
+
+/* Pengiriman */
+.shipping-box {
+    padding-top: 12px;
+}
+
+.shipping-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.shipping-selected {
+    background-color: #f6fffe;
+    border: 1px solid #b2dfdb;
+    border-radius: 6px;
+    padding: 10px 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Voucher */
+.row-between {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.applied-vouchers {
+    display: flex;
+    gap: 6px;
+}
+
+.v-tag {
+    border: 1px solid #ee4d2d;
+    color: #ee4d2d;
+    background-color: #fff5f3;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 2px 6px;
+    border-radius: 2px;
+}
+
+.v-tag-green {
+    border-color: #00bfa5;
+    color: #00bfa5;
+    background-color: #f0fdfb;
+}
+
+/* Metode Pembayaran */
+.section-title-sm {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+.payment-option {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #f5f5f5;
+    cursor: pointer;
+}
+
+.payment-option:last-child {
+    border-bottom: none;
+}
+
+.payment-option.disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+.pay-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.pay-icon {
+    font-size: 24px;
+}
+
+.pay-name {
+    font-size: 13px;
+    font-weight: 500;
+    color: #333;
+}
+
+.spay-saldo-label {
+    font-weight: 600;
+}
+
+.pay-desc {
+    font-size: 11px;
+    color: #777;
+    margin-top: 2px;
+}
+
+.pay-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.topup-mini-btn {
+    border: 1px solid #ee4d2d;
+    background-color: #fff;
+    color: #ee4d2d;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type="radio"] {
+    accent-color: #ee4d2d;
+    width: 18px;
+    height: 18px;
+}
+
+/* Rincian Pembayaran */
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.detail-row.total-row {
+    border-top: 1px solid #f0f0f0;
+    padding-top: 10px;
+    margin-top: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* Footer */
+.co-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: #fff;
+    border-top: 1px solid #eee;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    z-index: 30;
+}
+
+.footer-total-box {
+    padding: 8px 14px;
+    text-align: right;
+}
+
+.footer-price {
+    font-size: 16px;
+    font-weight: 700;
+    color: #ee4d2d;
+}
+
+.footer-saved {
+    font-size: 10px;
+    color: #ee4d2d;
+}
+
+.place-order-btn {
+    background-color: #ee4d2d;
+    color: #fff;
+    border: none;
+    height: 60px;
+    padding: 0 24px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.place-order-btn:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+/* Modal Alert & Sukses */
+.co-modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.55);
+    z-index: 999;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.co-modal-overlay.show {
+    display: flex;
+}
+
+.co-modal-box {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 24px 20px;
+    width: 100%;
+    max-width: 340px;
+    text-align: center;
+}
+
+.modal-icon {
+    font-size: 52px;
+    margin-bottom: 12px;
+}
+
+.modal-icon.error {
+    color: #ee4d2d;
+}
+
+.modal-icon.success {
+    color: #00bfa5;
+}
+
+.co-modal-box h3 {
+    margin: 0 0 8px 0;
+    font-size: 17px;
+    color: #333;
+}
+
+.co-modal-box p {
+    margin: 0 0 20px 0;
+    font-size: 13px;
+    color: #666;
+    line-height: 1.5;
+}
+
+.modal-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-modal-primary {
+    flex: 1;
+    padding: 12px;
+    background-color: #ee4d2d;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-modal-secondary {
+    flex: 1;
+    padding: 12px;
+    background-color: #f5f5f5;
+    color: #333;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}

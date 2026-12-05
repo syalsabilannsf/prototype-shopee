@@ -1,0 +1,122 @@
+/* Header */
+.rating-header {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    padding: 16px;
+}
+
+.rating-header .back-btn {
+    color: #ee4d2d;
+    font-size: 24px;
+    text-decoration: none;
+    margin-right: 16px;
+}
+
+.rating-header h1 {
+    font-size: 18px;
+    font-weight: 500;
+    margin: 0;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* Statistik Profil */
+.rating-stats-container {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    padding: 16px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.profile-pic {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #999;
+    font-size: 24px;
+    margin-right: 16px;
+}
+
+.stat-item {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-right: 1px solid #eee;
+}
+
+.stat-item:last-child {
+    border-right: none;
+}
+
+.stat-num {
+    font-weight: 600;
+    font-size: 14px;
+    color: #333;
+}
+
+.stat-label {
+    font-size: 10px;
+    color: #777;
+    margin-top: 4px;
+}
+
+/* Tab Navigasi */
+.rating-tabs {
+    display: flex;
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+}
+
+.tab-item {
+    flex: 1;
+    text-align: center;
+    padding: 14px 0;
+    font-size: 14px;
+    color: #555;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s ease;
+}
+
+.tab-item.active {
+    color: #ee4d2d;
+    border-bottom: 2px solid #ee4d2d;
+    font-weight: 500;
+}
+
+/* Tampilan Kosong (Empty State) */
+.empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.empty-icon {
+    width: 80px;
+    height: 80px;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+    color: #ddd;
+    font-size: 60px;
+}
+
+.empty-state p {
+    color: #777;
+    font-size: 14px;
+    margin: 0;
+}

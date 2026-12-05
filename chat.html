@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopee Redesign - Chat</title>
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/chat.css">
+</head>
+<body>
+   <!-- Header Halaman Chat -->
+    <header class="top-header">
+        <a href="index.html" class="back-btn" aria-label="Kembali">
+            <i class="ph ph-arrow-left"></i>
+        </a>
+        <h1 class="header-title">Chat</h1>
+        
+        <!-- Dropdown Menu (Titik Tiga) -->
+        <div class="header-dropdown-wrapper">
+            <button class="header-action-btn" id="chatMenuBtn">
+                <i class="ph ph-dots-three-circle"></i>
+            </button>
+            <div class="dropdown-menu" id="chatDropdown" style="display: none;">
+                <button id="filterUnreadBtn">Belum Dibaca</button>
+                <button id="readAllChatBtn">Tandai Baca Semua</button>
+                <button id="showAllChatBtn" style="display: none;">Tampilkan Semua</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Kolom Pencarian Chat (Di bawah header) -->
+    <div class="chat-search-container">
+        <div class="chat-search-box">
+            <i class="ph ph-magnifying-glass"></i>
+            <input type="text" id="chatSearchInput" placeholder="Cari nama toko...">
+        </div>
+    </div>
+
+    <!-- Konten Utama: Daftar Chat -->
+    <main class="chat-main">
+        <!-- Daftar chat akan di-render oleh js/chat.js -->
+        <div class="chat-list" id="chatList"></div>
+        
+        <!-- Tampilan kosong jika tidak ada chat -->
+        <div class="empty-state" id="emptyState" style="display: none;">
+            <i class="ph ph-chat-teardrop-slash"></i>
+            <p>Belum ada pesan dengan Penjual</p>
+        </div>
+    </main>
+
+    <!-- Link JS -->
+    <script src="js/chat.js"></script>
+</body>
+</html>

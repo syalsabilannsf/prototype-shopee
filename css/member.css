@@ -1,0 +1,302 @@
+/* Header */
+.member-header {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    padding: 16px;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.back-btn {
+    color: #ee4d2d;
+    font-size: 24px;
+    text-decoration: none;
+    margin-right: 16px;
+}
+
+.member-header h1 {
+    flex: 1;
+    font-size: 18px;
+    font-weight: 500;
+    margin: 0;
+    color: #333;
+}
+
+.header-right {
+    display: flex;
+    gap: 16px;
+    color: #ee4d2d;
+    font-size: 24px;
+}
+
+/* Tier Banner (Tema Classic = Abu-abu/Silver) */
+.tier-banner {
+    background: linear-gradient(135deg, #9e9e9e, #e0e0e0);
+    padding: 24px 16px 80px 16px;
+    color: #fff;
+}
+
+.tier-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tier-info h2 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.tier-info span {
+    font-size: 12px;
+    opacity: 0.9;
+}
+
+.member-name {
+    margin: 4px 0 0 0;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* Progress Card */
+.progress-card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 16px;
+    margin: -50px 16px 0 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    position: relative;
+    color: #333;
+}
+
+.progress-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.progress-text {
+    font-size: 14px;
+    color: #ee4d2d;
+}
+
+.tier-target {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 10px;
+    color: #777;
+}
+
+.tier-target i {
+    font-size: 16px;
+    color: #b0bec5;
+    /* Silver icon */
+}
+
+.progress-bar-container {
+    width: 100%;
+    height: 6px;
+    background-color: #f0f0f0;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background-color: #ee4d2d;
+}
+
+.progress-or {
+    text-align: center;
+    font-size: 12px;
+    color: #999;
+    margin: 12px 0;
+}
+
+.progress-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.progress-footer p {
+    margin: 0;
+    font-size: 10px;
+    color: #777;
+    line-height: 1.4;
+    max-width: 80%;
+}
+
+.progress-footer span {
+    font-size: 11px;
+    color: #777;
+    white-space: nowrap;
+}
+
+/* Section Umum */
+.section-container {
+    margin: 20px 16px 0 16px;
+}
+
+.section-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #ee4d2d;
+    margin: 0 0 12px 0;
+}
+
+/* Voucher Card */
+.voucher-card {
+    display: flex;
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.voucher-left {
+    background: #4db6ac;
+    /* Warna hijau tosca khas voucher member */
+    color: #fff;
+    width: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 12px 8px;
+    position: relative;
+    border-right: 1px dashed rgba(255, 255, 255, 0.5);
+}
+
+.tier-tag {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: #fff;
+    color: #4db6ac;
+    font-size: 8px;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-bottom-right-radius: 4px;
+}
+
+.voucher-left i {
+    font-size: 20px;
+    margin-bottom: 4px;
+}
+
+.voucher-left p {
+    margin: 0;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.voucher-left small {
+    font-size: 8px;
+    margin-top: 4px;
+    opacity: 0.9;
+}
+
+.voucher-right {
+    flex: 1;
+    padding: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.voucher-details h4 {
+    margin: 0 0 4px 0;
+    font-size: 14px;
+    color: #333;
+}
+
+.voucher-details p {
+    margin: 0 0 8px 0;
+    font-size: 11px;
+    color: #777;
+}
+
+.voucher-details small {
+    font-size: 10px;
+    color: #999;
+}
+
+.btn-claim {
+    background: #4db6ac;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Benefit Card */
+.benefit-card {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border-radius: 4px;
+    padding: 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.benefit-icon {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, #ffca28, #ffb300);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 20px;
+    margin-right: 12px;
+}
+
+.benefit-text {
+    flex: 1;
+}
+
+.benefit-text h4 {
+    margin: 0 0 4px 0;
+    font-size: 14px;
+    color: #333;
+}
+
+.benefit-text p {
+    margin: 0;
+    font-size: 11px;
+    color: #777;
+}
+
+.benefit-card>i {
+    color: #ee4d2d;
+    font-size: 16px;
+}
+
+/* Tombol Panah Buka Tutup */
+.toggle-container {
+    text-align: center;
+    margin-top: 12px;
+    margin-bottom: -4px;
+    cursor: pointer;
+    color: #ccc;
+}
+
+.toggle-container i {
+    font-size: 20px;
+    transition: transform 0.2s ease;
+}

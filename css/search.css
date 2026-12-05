@@ -1,0 +1,187 @@
+/* Header Halaman Pencarian */
+.search-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 60px;
+    background-color: var(--bg-light);
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+    gap: 10px;
+    border-bottom: 1px solid var(--border-color);
+    z-index: 100;
+}
+
+.back-btn {
+    color: var(--shopee-orange);
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    padding: 4px;
+}
+
+.search-input-box {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    background-color: #f5f5f5;
+    border: 1.5px solid var(--shopee-orange);
+    border-radius: 8px;
+    padding: 7px 10px;
+    gap: 8px;
+}
+
+.search-input-box input {
+    flex: 1;
+    border: none;
+    background: transparent;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+    color: #222;
+    min-width: 0;
+}
+
+.clear-input-btn {
+    font-size: 18px;
+    color: #aaa;
+    cursor: pointer;
+}
+
+.input-icons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-muted);
+    font-size: 19px;
+    border-left: 1px solid #e0e0e0;
+    padding-left: 8px;
+}
+
+.search-submit-btn {
+    background-color: var(--shopee-orange);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.search-submit-btn:active {
+    background-color: var(--shopee-orange-dark);
+}
+
+/* Konten Riwayat Pencarian */
+.search-main {
+    margin-top: 60px;
+    background-color: var(--bg-light);
+    min-height: calc(100vh - 60px);
+}
+
+.history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 16px 10px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.history-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #444;
+}
+
+.clear-all-btn {
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.clear-all-btn:hover {
+    color: var(--shopee-orange);
+}
+
+/* Daftar List ke Bawah (Bersih, Tanpa Grid Gambar) */
+.history-list {
+    list-style: none;
+}
+
+.history-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 13px 16px;
+    border-bottom: 1px solid var(--border-color);
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+.history-item:active {
+    background-color: #fafafa;
+}
+
+.history-item-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    overflow: hidden;
+}
+
+.history-item-left i {
+    font-size: 18px;
+    color: #999;
+}
+
+.history-text {
+    font-size: 14px;
+    color: #222;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.delete-item-btn {
+    background: none;
+    border: none;
+    color: #bbb;
+    font-size: 18px;
+    padding: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.delete-item-btn:hover {
+    color: var(--shopee-orange);
+}
+
+/* State Kosong */
+.empty-history {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    color: var(--text-muted);
+    gap: 8px;
+}
+
+.empty-history i {
+    font-size: 36px;
+    opacity: 0.4;
+}
+
+.empty-history p {
+    font-size: 13px;
+}
