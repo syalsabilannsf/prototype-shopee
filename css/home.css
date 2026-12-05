@@ -14,20 +14,23 @@
 
 .search-container {
     flex: 1;
+    min-width: 0;
     display: flex;
     align-items: center;
     background-color: var(--bg-light);
     border-radius: 8px;
     /* Lebih rounded/modern */
-    padding: 8px 12px;
-    margin-right: 16px;
+    padding: 8px 10px;
+    margin-right: 12px;
 }
 
 .search-container input {
     border: none;
     background: transparent;
     flex: 1;
-    margin: 0 8px;
+    min-width: 0;
+    width: 100%;
+    margin: 0 6px;
     outline: none;
     font-family: inherit;
     font-size: 14px;
@@ -37,13 +40,16 @@
 .camera-icon {
     font-size: 20px;
     color: var(--text-muted);
+    flex-shrink: 0;
 }
 
 .header-actions {
     display: flex;
-    gap: 16px;
+    align-items: center;
+    gap: 12px;
     color: var(--bg-light);
-    font-size: 26px;
+    font-size: 24px;
+    flex-shrink: 0;
 }
 
 .action-icon {
